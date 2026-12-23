@@ -2,7 +2,7 @@
 
 Tell it what is in your kitchen and how many days to plan. It builds a meal plan that uses up food before it goes off, and gives you a short list of what to buy.
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:**
 
 I built this for myself. I kept buying groceries and then throwing half of them out, and I wanted one place that answers "what can I make with what I have this week?"
 
